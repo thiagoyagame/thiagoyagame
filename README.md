@@ -36,8 +36,8 @@ Bacharel em Ciência da Computação (Formação em Dezembro/2026) | Desenvolved
 ### 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=thiagoyagame&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagoyagame&layout=compact&theme=tokyonight&langs_count=7" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=thiagoyagame&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagoyagame&layout=compact&theme=tokyonight&langs_count=7" alt="Top Languages" />
 </p>
 
 ---
