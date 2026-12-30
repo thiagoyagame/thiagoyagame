@@ -1,8 +1,7 @@
 <h1 align="center">Olá, eu sou o Thiago Marinho 👋</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SEU-USUARIO-GITHUB&color=blueviolet&style=flat-square" alt="Profile Views" />
-  <a href="https://linkedin.com/in/seu-linkedin">
+  <a href="https://www.linkedin.com/in/thiago-marinho-95654998/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
 </p>
@@ -28,8 +27,11 @@ Bacharel em Ciência da Computação (Formação em Dezembro/2026) | Desenvolved
 
 ### 📱 Projetos em Destaque
 
-* **[Let's Bake](https://github.com/thiagoyagame/ReceitasApp)** *(App Mobile)*: Aplicativo desenvolvido em **React Native com Expo** voltado para home breadmakers, apresentando gerenciamento de receitas, escala de ingredientes, suporte a Dark Mode e cálculos de levain.
-* **[KPGAME](https://github.com/thiagoyagame/KPGAME)**:  jogo 2D de plataforma para Android sobre conscientização ambiental (HTML5 Canvas, JavaScript, Android Studio/Gradle).
+* **[Check-inMI](projetos/check-inmi.md)** *(em fase de testes)*: sistema de check-in para ministérios infantis, com app dos pais, app da equipe, impressão de etiquetas e controle de vagas por sala. JavaScript, Firebase (Auth, Firestore, Security Rules), Electron, Playwright e GitHub Actions. O código é privado; a página conta o problema, as decisões e os testes.
+* **Let's Bake** *(App Mobile, código privado)*: Aplicativo desenvolvido em **React Native com Expo** voltado para home breadmakers, apresentando gerenciamento de receitas, escala de ingredientes, suporte a Dark Mode e cálculos de levain.
+* **[KPGAME](https://github.com/thiagoyagame/KPGAME)**:  jogo 2D de plataforma sobre conscientização ambiental, feito em HTML5 Canvas e empacotado para Android com WebView, ponte JavaScript ↔ Kotlin e anúncios do AdMob.
+* **[Nuvem Regadora](https://github.com/thiagoyagame/Cloudraining)**: jogo casual 2D com 8 fases, em três idiomas, para Android e navegador.
+* **[Infraestrutura segura (Blue Team)](https://github.com/thiagoyagame/Blue-team-infraestrutura-segura)**: laboratório com VLANs, DNS, LDAP, automação com Ansible e logs centralizados no Graylog.
 
 ---
 
